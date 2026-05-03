@@ -1,0 +1,39 @@
+.instagram-stories-container {
+  width: 100%;
+  max-width: 450px; /* Mobile width */
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fff;
+  height: 100vh;
+  border: 1px solid #dbdbdb;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.stories-list-container {
+  padding: 10px 0;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.stories-list {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 0 10px;
+  /* Basic styling for scrollbar so it looks decent on desktop */
+  scrollbar-width: thin; 
+}
+
+.stories-list::-webkit-scrollbar {
+  height: 6px;
+}
+
+.stories-list::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+.stories-loading, .stories-error {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+}

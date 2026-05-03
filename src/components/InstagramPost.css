@@ -1,0 +1,67 @@
+.instagram-post {
+  border-bottom: 1px solid #dbdbdb;
+  padding-bottom: 10px;
+  background-color: #fff;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+
+.post-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #dbdbdb;
+}
+
+.post-username {
+  font-weight: 600;
+  font-size: 14px;
+  color: #262626;
+}
+
+.post-image-container {
+  width: 100%;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.post-actions {
+  display: flex;
+  padding: 10px;
+  gap: 15px;
+}
+
+.post-action-icon {
+  font-size: 20px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.post-caption-section {
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.post-likes {
+  font-weight: 600;
+  color: #262626;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.caption-text {
+  color: #262626;
+  margin-left: 4px;
+}

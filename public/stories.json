@@ -1,0 +1,138 @@
+[
+  {
+    "userId": "1",
+    "name": "Odinson",
+    "avatar": "/images/story_image_3.png",
+    "items": [
+      {
+        "id": "1-1",
+        "imageUrl": "/images/story_image_1.png",
+        "timestamp": "2h"
+      },
+      {
+        "id": "1-2",
+        "imageUrl": "/images/story_image_6.png",
+        "timestamp": "1h"
+      }
+    ]
+  },
+  {
+    "userId": "2",
+    "name": "Coffee Lover",
+    "avatar": "/images/story_image_2.png",
+    "items": [
+      {
+        "id": "2-1",
+        "imageUrl": "/images/story_image_2.png",
+        "timestamp": "4h"
+      },
+      {
+        "id": "2-2",
+        "imageUrl": "/images/story_image_7.png",
+        "timestamp": "3h"
+      },
+      {
+        "id": "2-3",
+        "imageUrl": "/images/story_image_8.png",
+        "timestamp": "2h"
+      }
+    ]
+  },
+  {
+    "userId": "3",
+    "name": "Pet Adventures",
+    "avatar": "/images/story_image_3.png",
+    "items": [
+      {
+        "id": "3-1",
+        "imageUrl": "/images/story_image_3.png",
+        "timestamp": "5h"
+      },
+      {
+        "id": "3-2",
+        "imageUrl": "/images/story_image_10.png",
+        "timestamp": "4h"
+      }
+    ]
+  },
+  {
+    "userId": "4",
+    "name": "Live Music",
+    "avatar": "/images/story_image_4.png",
+    "items": [
+      {
+        "id": "4-1",
+        "imageUrl": "/images/story_image_4.png",
+        "timestamp": "6h"
+      }
+    ]
+  },
+  {
+    "userId": "5",
+    "name": "Mountain Explorer",
+    "avatar": "/images/story_image_5.png",
+    "items": [
+      {
+        "id": "5-1",
+        "imageUrl": "/images/story_image_5.png",
+        "timestamp": "12h"
+      },
+      {
+        "id": "5-2",
+        "imageUrl": "/images/story_image_9.png",
+        "timestamp": "10h"
+      }
+    ]
+  },
+  {
+    "userId": "6",
+    "name": "Tech Guru",
+    "avatar": "/images/story_image_8.png",
+    "items": [
+      {
+        "id": "6-1",
+        "imageUrl": "/images/story_image_2.png",
+        "timestamp": "1h"
+      },
+      {
+        "id": "6-2",
+        "imageUrl": "/images/story_image_4.png",
+        "timestamp": "30m"
+      }
+    ]
+  },
+  {
+    "userId": "7",
+    "name": "Travel Diaries",
+    "avatar": "/images/story_image_5.png",
+    "items": [
+      {
+        "id": "7-1",
+        "imageUrl": "/images/story_image_9.png",
+        "timestamp": "3h"
+      },
+      {
+        "id": "7-2",
+        "imageUrl": "/images/story_image_1.png",
+        "timestamp": "1h"
+      }
+    ]
+  },
+  {
+    "userId": "8",
+    "name": "Foodie Findings",
+    "avatar": "/images/story_image_7.png",
+    "items": [
+      {
+        "id": "8-1",
+        "imageUrl": "/images/story_image_7.png",
+        "timestamp": "4h"
+      },
+      {
+        "id": "8-2",
+        "imageUrl": "/images/story_image_2.png",
+        "timestamp": "2h"
+      }
+    ]
+  }
+]
